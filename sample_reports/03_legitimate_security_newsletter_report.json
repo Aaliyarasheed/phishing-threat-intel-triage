@@ -1,0 +1,33 @@
+{
+  "report_metadata": {
+    "generated_at_utc": "2026-11-19T13:02:11Z",
+    "source": "03_legitimate_security_newsletter.eml",
+    "tool": "Automated Phishing & Threat Intel Triage Tool v1.0"
+  },
+  "verdict_summary": {
+    "risk_score": 0,
+    "verdict": "LOW / BENIGN",
+    "findings": []
+  },
+  "threat_intelligence": {
+    "ips": [
+      {
+        "indicator": "203.0.113.10",
+        "vt_malicious": 0,
+        "vt_total": 92,
+        "abuse_confidence": 0,
+        "abuse_reports": 0,
+        "country": "US"
+      }
+    ],
+    "domains": [
+      {
+        "indicator": "sec-digest.org",
+        "vt_malicious": 0,
+        "vt_total": 94,
+        "urlscan_malicious": false
+      }
+    ],
+    "hashes": []
+  }
+}
