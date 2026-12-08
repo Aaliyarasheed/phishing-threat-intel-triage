@@ -1,0 +1,23 @@
+From: "CFO Office - Accounts Payable" <cfo.office@corp-example.internal>
+To: finance.redacted@corp-example.internal
+Reply-To: billing.desk@acmecorp-billing-pay.example
+Return-Path: <mailer@acmecorp-billing-pay.example>
+Subject: Urgent Wire Transfer Needed Today - Updated Vendor Banking Details
+Date: Thu, 19 Nov 2026 11:42:05 +0000
+Message-ID: <20261119114205.55210@acmecorp-billing-pay.example>
+Received: from relay.acmecorp-billing-pay.example (198.51.100.77) by mx1.corp-example.internal with ESMTPS; Thu, 19 Nov 2026 11:42:08 +0000
+Authentication-Results: mx1.corp-example.internal; spf=softfail; dkim=none; dmarc=fail
+MIME-Version: 1.0
+Content-Type: text/plain; charset="utf-8"
+
+Hi Finance Team,
+
+I am currently traveling and need you to process an urgent wire transfer of $48,500 before 4 PM today.
+Please download the updated vendor invoice portal details here:
+
+https://acmecorp-billing-pay.example/invoices/Q4-wire-update
+
+Reply directly to this email once initiated.
+
+Thanks,
+CFO Office
