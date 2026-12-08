@@ -1,0 +1,18 @@
+From: "Weekly Blue Team Digest" <digest@sec-digest.org>
+To: analyst.redacted@corp-example.internal
+Return-Path: <bounce@sec-digest.org>
+Subject: Weekly Blue Team Detection Engineering Newsletter - Issue #142
+Date: Thu, 19 Nov 2026 13:00:00 +0000
+Message-ID: <20261119130000.10441@sec-digest.org>
+Received: from mail.sec-digest.org (203.0.113.10) by mx1.corp-example.internal with ESMTPS; Thu, 19 Nov 2026 13:00:02 +0000
+Authentication-Results: mx1.corp-example.internal; spf=pass; dkim=pass; dmarc=pass
+MIME-Version: 1.0
+Content-Type: text/plain; charset="utf-8"
+
+Hello Defenders,
+
+Here is this week's roundup of Sigma rules, Sysmon tuning guides, and MITRE ATT&CK updates:
+https://sec-digest.org/issues/142
+
+Stay secure,
+The Blue Team Digest Editors
