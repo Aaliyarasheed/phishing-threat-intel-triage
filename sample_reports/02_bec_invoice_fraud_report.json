@@ -1,0 +1,39 @@
+{
+  "report_metadata": {
+    "generated_at_utc": "2026-11-19T11:45:19Z",
+    "source": "02_bec_invoice_fraud.eml",
+    "tool": "Automated Phishing & Threat Intel Triage Tool v1.0"
+  },
+  "verdict_summary": {
+    "risk_score": 100,
+    "verdict": "CRITICAL / MALICIOUS",
+    "findings": [
+      "SPF validation failed (spf=softfail)",
+      "DMARC policy alignment failed (dmarc=fail)",
+      "Reply-To domain mismatch (acmecorp-billing-pay.example != From domain corp-example.internal)",
+      "Moderate AbuseIPDB score (68%) for sender IP 198.51.100.77",
+      "Malicious domain reputation for acmecorp-billing-pay.example (VT: 4/94, URLScan malicious: True)"
+    ]
+  },
+  "threat_intelligence": {
+    "ips": [
+      {
+        "indicator": "198.51.100.77",
+        "vt_malicious": 5,
+        "vt_total": 92,
+        "abuse_confidence": 68,
+        "abuse_reports": 39,
+        "country": "NL"
+      }
+    ],
+    "domains": [
+      {
+        "indicator": "acmecorp-billing-pay.example",
+        "vt_malicious": 4,
+        "vt_total": 94,
+        "urlscan_malicious": true
+      }
+    ],
+    "hashes": []
+  }
+}
